@@ -1,0 +1,33 @@
+# secrets
+.env
+*.env
+infra/.env
+
+# backups and dumps
+backups/
+*.sql
+*.dump
+
+# node
+node_modules/
+.next/
+out/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# system/editor
+.DS_Store
+.vscode/
+.idea/
+
+# temporary compose backups
+infra/docker-compose.yml.bak
+infra/docker-compose.yml.before-web
+
+# keep migration SQL files
+!migrations/
+!migrations/*.sql
