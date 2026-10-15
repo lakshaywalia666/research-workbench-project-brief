@@ -1,5 +1,3 @@
-# Research Workbench: portfolio demonstration
+# Portfolio scope
 
-Research workspace; implementation is not present in the supplied transfer.
-
-The supplied transfer contains no runnable implementation. No application image or live demo is claimed.
+The linked portfolio entry is a browser planning exercise with fictional state. There is no recovered backend implementation in this repository. Do not treat the exercise as evidence of a running research service.
